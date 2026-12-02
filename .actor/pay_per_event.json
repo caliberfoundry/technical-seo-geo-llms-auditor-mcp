@@ -1,0 +1,14 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "minimalMaxTotalChargeUsd": 0.01,
+  "pricingPerEvent": {
+    "actorChargeEvents": {
+      "page-audited": {
+        "eventTitle": "Web Page Audited (SEO + Schema.org + GEO/AI Readiness)",
+        "eventDescription": "Charged once per URL audited for on-page SEO, JSON-LD, broken links, llms.txt, and AI crawler rules.",
+        "eventPriceUsd": 0.008,
+        "isPrimary": true
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Technical SEO, Schema.org & AI-Search Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Page URLs to Audit",
+      "type": "array",
+      "description": "One or more public HTTPS page URLs (for example https://caliberfoundry.com, https://apify.com).",
+      "editor": "stringList",
+      "minItems": 1,
+      "maxItems": 200,
+      "default": ["https://caliberfoundry.com", "https://apify.com"],
+      "prefill": ["https://caliberfoundry.com", "https://apify.com"]
+    },
+    "checkBrokenLinks": {
+      "title": "Check Outgoing Links for 4xx/5xx",
+      "type": "boolean",
+      "description": "Probe unique links extracted from each page to surface broken internal/external links.",
+      "default": true
+    },
+    "maxLinksPerPage": {
+      "title": "Max Links to Probe Per Page",
+      "type": "integer",
+      "description": "Cap outgoing link status checks per page.",
+      "default": 10,
+      "prefill": 10,
+      "minimum": 0,
+      "maximum": 40
+    },
+    "timeoutMs": {
+      "title": "HTTP Timeout per Request (ms)",
+      "type": "integer",
+      "description": "Timeout per HTTP request in milliseconds.",
+      "default": 8000,
+      "minimum": 1000,
+      "maximum": 30000
+    }
+  },
+  "required": ["urls"]
+}

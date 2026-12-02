@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.caliberfoundry/technical-seo-geo-llms-auditor-mcp",
+  "title": "Technical SEO, Schema.org & AI-Search (llms.txt / GEO) Auditor",
+  "description": "Audit pages for technical SEO, Schema.org JSON-LD, broken links, llms.txt & AI bots.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/caliberfoundry/technical-seo-geo-llms-auditor-mcp",
+  "repository": {
+    "url": "https://github.com/caliberfoundry/technical-seo-geo-llms-auditor-mcp",
+    "source": "github",
+    "id": "1480563292"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://caliberfoundry--technical-seo-geo-llms-auditor-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token prefixed with Bearer (e.g. Bearer apify_api_...)",
+          "value": "Bearer {apify_api_token}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "apify_api_token": {
+              "description": "Your Apify API token from https://console.apify.com/settings/integrations",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

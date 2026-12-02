@@ -1,0 +1,66 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": { "type": "string" },
+      "finalUrl": { "type": "string" },
+      "httpStatus": { "type": ["integer", "null"] },
+      "seoGeoScore": { "type": "integer" },
+      "grade": { "type": "string" },
+      "title": { "type": ["string", "null"] },
+      "titleLength": { "type": "integer" },
+      "metaDescriptionLength": { "type": "integer" },
+      "canonicalUrl": { "type": ["string", "null"] },
+      "h1Count": { "type": "integer" },
+      "jsonLdTypes": { "type": "array" },
+      "hasOpenGraph": { "type": "boolean" },
+      "hasTwitterCard": { "type": "boolean" },
+      "hasLlmsTxt": { "type": "boolean" },
+      "hasSitemapXml": { "type": "boolean" },
+      "aiBotsAllowed": { "type": "object" },
+      "linksChecked": { "type": "integer" },
+      "brokenLinkCount": { "type": "integer" },
+      "brokenLinks": { "type": "array" },
+      "findings": { "type": "array" },
+      "error": { "type": ["string", "null"] },
+      "auditedAt": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Technical SEO & AI-Search Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "httpStatus",
+          "seoGeoScore",
+          "grade",
+          "titleLength",
+          "metaDescriptionLength",
+          "h1Count",
+          "jsonLdTypes",
+          "hasLlmsTxt",
+          "hasSitemapXml",
+          "brokenLinkCount"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "URL", "format": "link" },
+          "httpStatus": { "label": "HTTP", "format": "number" },
+          "seoGeoScore": { "label": "Score (0-100)", "format": "number" },
+          "grade": { "label": "Grade", "format": "text" },
+          "titleLength": { "label": "Title Len", "format": "number" },
+          "metaDescriptionLength": { "label": "Meta Desc Len", "format": "number" },
+          "h1Count": { "label": "H1s", "format": "number" },
+          "jsonLdTypes": { "label": "Schema.org Types", "format": "array" },
+          "hasLlmsTxt": { "label": "llms.txt", "format": "boolean" },
+          "hasSitemapXml": { "label": "sitemap.xml", "format": "boolean" },
+          "brokenLinkCount": { "label": "Broken Links", "format": "number" }
+        }
+      }
+    }
+  }
+}
