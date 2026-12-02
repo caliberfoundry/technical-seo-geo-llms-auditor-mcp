@@ -90,3 +90,25 @@ Point Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client at:
 - **How is the 0-100 SEO/GEO score calculated?** Weights HTTP 2xx (15), title (10), meta description (10), canonical (10), single H1 (10), JSON-LD (10), OG+Twitter (10), `/llms.txt` (10), `/sitemap.xml` (5), and unblocked AI crawlers (10), minus broken-link penalties.
 - **Local CLI Skill ($19.00 on Agensi):** [https://www.agensi.io/skills/technical-seo-geo-llms-txt-auditor](https://www.agensi.io/skills/technical-seo-geo-llms-txt-auditor)
 - **Full Caliber Foundry MCP Catalog:** [https://caliberfoundry.com/mcp/](https://caliberfoundry.com/mcp/)
+
+## Self-Hosted & Local stdio Mode (Glama / Claude Desktop / Cursor)
+
+Running without Apify runtime environment variables automatically starts standard MCP `stdio` transport:
+
+```json
+{
+  "mcpServers": {
+    "technical-seo-geo-llms-auditor-mcp": {
+      "command": "node",
+      "args": ["dist/src/main.js", "--stdio"]
+    }
+  }
+}
+```
+
+Or run via Docker directly over `stdio` or standalone HTTP (`--http`, `PORT=8080`):
+
+```bash
+docker build -t caliberfoundry/technical-seo-geo-llms-auditor-mcp .
+docker run -i --rm caliberfoundry/technical-seo-geo-llms-auditor-mcp
+```
