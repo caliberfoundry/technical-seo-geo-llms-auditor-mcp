@@ -20,7 +20,7 @@ export function createSeoGeoMcpServer(options?: McpServerOptions): McpServer {
     'audit_page_seo_geo',
     {
       title: 'Audit Page Technical SEO, Schema.org & GEO/AI Readiness',
-      description: 'Audits a public URL for title/meta/canonical/H1, Schema.org JSON-LD, broken links, /sitemap.xml, /llms.txt, and robots.txt AI crawler rules.',
+      description: 'Use when running a full Technical SEO and Generative Engine Optimization (GEO) audit on a URL. Checks HTTP status, title, meta description, canonical, H1, Schema.org JSON-LD, OpenGraph/Twitter cards, /llms.txt, /sitemap.xml, robots.txt AI bots, and broken links, returning a 0-100 A-F scorecard.',
       inputSchema: {
         url: z.string().url().describe('Public HTTPS page URL to audit.'),
         checkBrokenLinks: z.boolean().optional().default(true).describe('Probe outgoing links for 4xx/5xx status codes.'),
@@ -49,7 +49,7 @@ export function createSeoGeoMcpServer(options?: McpServerOptions): McpServer {
     'check_site_ai_readiness',
     {
       title: 'Check Site AI Crawler & llms.txt Readiness',
-      description: 'Probes robots.txt (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), /llms.txt, /sitemap.xml, and Schema.org JSON-LD.',
+      description: 'Use when quickly checking whether a domain is ready for AI search engines (ChatGPT, Claude, Perplexity). Inspects robots.txt rules for GPTBot/ClaudeBot/PerplexityBot/OAI-SearchBot/Google-Extended, /llms.txt, /sitemap.xml, and JSON-LD without crawling outgoing links.',
       inputSchema: {
         url: z.string().url().describe('Public website homepage URL.'),
       },

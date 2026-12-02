@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "technical-seo-geo-llms-auditor-mcp",
-  "title": "Technical SEO, Schema.org & AI-Search (GEO/llms.txt) Auditor",
-  "description": "Zero-browser Technical SEO, Schema.org JSON-LD, broken link, /llms.txt, and AI-bot robots.txt (GPTBot/ClaudeBot/PerplexityBot) auditor with Standby /mcp support.",
+  "title": "llms.txt Checker, AI Crawler & Technical SEO/GEO Auditor (MCP)",
+  "description": "Audit any website for /llms.txt AI discovery, robots.txt AI crawler rules (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), Schema.org JSON-LD, broken links, /sitemap.xml, and 0-100 SEO+GEO score. Zero browser overhead, Standby /mcp.",
   "version": "1.0",
   "buildTag": "latest",
   "usesStandbyMode": true,
