@@ -1,6 +1,7 @@
 # llms.txt Checker, AI Crawler & Technical SEO/GEO Auditor (MCP)
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/caliberfoundry-technical-seo-geo-llms-auditor-mcp-pz7tpc)](https://m8ven.ai/mcp/caliberfoundry/technical-seo-geo-llms-auditor-mcp?s=readme)
+[![caliberfoundry/technical-seo-geo-llms-auditor-mcp MCP server](https://glama.ai/mcp/servers/caliberfoundry/technical-seo-geo-llms-auditor-mcp/badges/score.svg)](https://glama.ai/mcp/servers/caliberfoundry/technical-seo-geo-llms-auditor-mcp)
 
 llms.txt Checker, AI Search Crawler Auditor & Technical SEO / GEO Scraper. Built by **Caliber Foundry** (`https://caliberfoundry.com/`) with dual **Apify Batch Actor** + real-time **Apify Standby Server Actor (`/mcp`)** support, **Pay-Per-Event** billing (`$0` start fee), and RFC 6890 SSRF protection.
 
